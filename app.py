@@ -4,8 +4,7 @@ import os
 from dotenv import load_dotenv
 
 # Load environment variables
-load_dotenv()
-openai.api_key = os.getenv("OPENAI_API_KEY")
+OPENAI_API_KEY = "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"
 
 # ---- Streamlit Page ----
 st.set_page_config(page_title="Healthcare Chatbot", page_icon="🏥")
